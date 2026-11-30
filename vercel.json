@@ -1,0 +1,7 @@
+{
+  "framework": "vite",
+  "installCommand": "cd blog-app && npm ci",
+  "buildCommand": "cd blog-app && npm run build",
+  "outputDirectory": "blog-app/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
